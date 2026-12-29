@@ -1,5 +1,14 @@
 # Delphi — Academic Engine
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NotebookLM-1A73E8?style=for-the-badge&amp;logo=notebooklm&amp;logoColor=white" alt="NotebookLM" />
+  <img src="https://img.shields.io/badge/Pandoc-2B2B2B?style=for-the-badge&amp;logo=pandoc&amp;logoColor=white" alt="Pandoc" />
+  <img src="https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&amp;logo=typst&amp;logoColor=white" alt="Typst" /><br/>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&amp;logo=markdown&amp;logoColor=white" alt="Markdown" />
+</p>
+
 A command-line engine that runs the whole lifecycle of a long academic document: it initialises the structure, gathers sources, drives the writing, lints the Markdown and compiles the result. The project is data on disk; the writing is delegated to NotebookLM, grounded on the sources that were loaded.
 
 ## Table of contents
